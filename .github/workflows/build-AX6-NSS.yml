@@ -11,6 +11,9 @@ env:
   FILES: AX6-IPQ/files
   TZ: Asia/Shanghai
 
+permissions:
+  contents: write
+    
 jobs:
   build:
     runs-on: ubuntu-22.04
