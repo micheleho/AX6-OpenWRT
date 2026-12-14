@@ -171,7 +171,7 @@ jobs:
           | 密码 | 空（首次登录后请自行设置） |
 
     - name: Delete old releases
-      uses: drprasad/delete-older-releases@master
+      uses: dev-drprasad/delete-older-releases@master
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
