@@ -96,6 +96,9 @@ jobs:
         chmod +x $DIY_SH
         cd openwrt
         $GITHUB_WORKSPACE/$DIY_SH
+        # ========== 全自动注入插件配置 ==========
+        echo "CONFIG_PACKAGE_luci-app-cloudflarespeedtest=y" >> .config
+        echo "CONFIG_PACKAGE_luci-i18n-cloudflarespeedtest-zh-cn=y" >> .config
 
     - name: Download package
       working-directory: ./openwrt
@@ -150,6 +153,7 @@ jobs:
           - ZeroTier
           - WireGuard
           - frpc
+          - CloudflareSpeedTest
 
           ### 固件文件
 
@@ -167,7 +171,7 @@ jobs:
           | 密码 | 空（首次登录后请自行设置） |
 
     - name: Delete old releases
-      uses: dev-drprasad/delete-older-releases@master
+      uses: drprasad/delete-older-releases@master
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
