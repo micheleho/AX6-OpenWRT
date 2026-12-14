@@ -1,4 +1,4 @@
-name: Build OpenWRT for AX6-NSS (Custom)
+name: Build OpenWRT for AX6-NSS-Custom
 
 on:
   workflow_dispatch:
