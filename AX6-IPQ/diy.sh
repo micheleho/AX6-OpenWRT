@@ -81,4 +81,6 @@ chmod +x "$DIY_DIR/frp/patch_enable.sh"
 
 #修改主机名
 #sed -i "s/hostname='ImmortalWrt'/hostname='Redmi-AX6'/g" package/base-files/files/bin/config_generate
-git clone https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest.git package/luci-app-cloudflarespeedtest
+
+# 添加 CloudflareSpeedTest 主程序与中文语言包
+git clone --depth 1 https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest.git package/luci-app-cloudflarespeedtest
